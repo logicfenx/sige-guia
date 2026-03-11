@@ -1,0 +1,19 @@
+{
+    "name": "@logicfenx/sige-guia",
+    "version": "1.0.0",
+    "description": "Paquete NPM correspondiente a sige-guia",
+    "main": "index.js",
+    "scripts": {
+        "test": "echo \"Error: no test specified\" && exit 1"
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/logicfenx/sige-guia.git"
+    },
+    "author": "Logicfenx",
+    "license": "MIT",
+    "bugs": {
+        "url": "https://tagbookmarks.info/es/sige/"
+    },
+    "homepage": "https://tagbookmarks.info/es/sige/"
+}
